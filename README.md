@@ -58,7 +58,7 @@ The plugin ships with a Bulgarian translation in `languages/`. The template for 
 ```bash
 composer install
 composer test               # PHPUnit, PHP 8.4+
-node --test tests/js/       # calendar logic, Node 24+
+node --test tests/js/*.test.cjs       # calendar logic, Node 24+
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the project layout and how to update the translations.

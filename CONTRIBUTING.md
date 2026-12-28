@@ -63,7 +63,7 @@ version.
 ```bash
 composer install
 composer test
-node --test tests/js/
+node --test tests/js/*.test.cjs
 ```
 
 A test fails when a translatable string has no Bulgarian translation.
