@@ -2,44 +2,82 @@ name: Tests
 
 on:
   pull_request:
+    branches: [main]
   push:
-  workflow_dispatch:
+    branches: [main]
+  # The release package workflow runs these checks before it builds.
+  workflow_call:
 
 permissions:
   contents: read
 
 jobs:
-  phpunit:
+  test:
     runs-on: ubuntu-latest
+    name: PHPUnit (PHP 8.6)
+
     steps:
-      - uses: actions/checkout@v7
-      - uses: shivammathur/setup-php@v2
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: '8.6'
           coverage: none
-      - run: composer install --no-interaction --prefer-dist
-      - run: composer test
+
+      # composer.lock is not committed, so key the cache on composer.json.
+      - name: Cache Composer dependencies
+        uses: actions/cache@v6
+        with:
+          path: vendor
+          key: composer-8.6-${{ hashFiles('composer.json') }}
+
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist
+
+      - name: Run tests
+        run: vendor/bin/phpunit
 
   lint-minimum-php:
     runs-on: ubuntu-latest
+    # The plugin header says "Requires PHP: 8.2": make sure every file the
+    # plugin ships still parses there.
+    name: Lint (PHP 8.2)
+
     steps:
-      - uses: actions/checkout@v7
-      - uses: shivammathur/setup-php@v2
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
         with:
-          php-version: '7.4'
+          php-version: '8.2'
           coverage: none
-      - run: |
-          php -l wp-hopiday-card.php
-          php -l assets/translations.php
+          tools: none
+
+      - name: Lint plugin files
+        run: |
+          find wp-hopiday-card.php uninstall.php includes views languages -name '*.php' -print0 \
+            | xargs -0 -n1 php -l
 
   javascript:
     runs-on: ubuntu-latest
+    name: JavaScript (Node 24)
+
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
-      - run: |
-          node --check assets/card.js
-          node --check assets/admin.js
-      - run: node --test tests/card.test.cjs
+
+      - name: Check syntax
+        run: |
+          node --check assets/js/card.js
+          node --check assets/js/admin.js
+
+      - name: Run tests
+        run: node --test tests/js/

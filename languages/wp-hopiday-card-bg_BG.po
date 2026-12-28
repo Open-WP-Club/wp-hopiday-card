@@ -1,0 +1,348 @@
+# Bulgarian translation of Holiday Card.
+msgid ""
+msgstr ""
+"Project-Id-Version: Holiday Card 1.4.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Open-WP-Club/wp-hopiday-card/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wp-hopiday-card\n"
+"Language: bg_BG\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Holiday Card"
+msgstr "Празничен календар за доставки"
+
+msgid "A holiday message with an interactive calendar of dispatch and delivery dates."
+msgstr "Празнично съобщение с интерактивен календар за изпращане и доставка."
+
+msgid "Open WP Club"
+msgstr "Open WP Club"
+
+msgid "Holiday calendar"
+msgstr "Празничен календар"
+
+msgid "Holiday opening hours"
+msgstr "Празнично работно време"
+
+msgid "Happy holidays!"
+msgstr "Весели празници!"
+
+msgid "Dates are estimates and depend on the courier’s schedule."
+msgstr "Датите са ориентировъчни и зависят от графика на куриера."
+
+msgid "Enter valid dates for the display period."
+msgstr "Въведете валидни дати за периода."
+
+msgid "The end date must be on or after the start date."
+msgstr "Краят на периода трябва да е на или след началната дата."
+
+msgid "Enter valid exception dates in YYYY-MM-DD format."
+msgstr "Въведете валидни дати във формат ГГГГ-ММ-ДД за изключенията."
+
+msgid "Christmas"
+msgstr "Коледа"
+
+msgid "Easter"
+msgstr "Великден"
+
+msgid "New Year"
+msgstr "Нова година"
+
+msgid "Valentine’s Day"
+msgstr "Свети Валентин"
+
+msgid "Labour Day"
+msgstr "Ден на труда"
+
+msgid "Halloween"
+msgstr "Хелоуин"
+
+msgid "Europe Day"
+msgstr "Ден на Европа"
+
+msgid "No illustration"
+msgstr "Без илюстрация"
+
+msgctxt "weekday checkbox"
+msgid "Mon"
+msgstr "Пн"
+
+msgctxt "weekday checkbox"
+msgid "Tue"
+msgstr "Вт"
+
+msgctxt "weekday checkbox"
+msgid "Wed"
+msgstr "Ср"
+
+msgctxt "weekday checkbox"
+msgid "Thu"
+msgstr "Чт"
+
+msgctxt "weekday checkbox"
+msgid "Fri"
+msgstr "Пт"
+
+msgctxt "weekday checkbox"
+msgid "Sat"
+msgstr "Сб"
+
+msgctxt "weekday checkbox"
+msgid "Sun"
+msgstr "Нд"
+
+msgid "Button text"
+msgstr "Текст на бутона"
+
+msgid "Card title"
+msgstr "Заглавие на карето"
+
+msgid "Message and store hours"
+msgstr "Съобщение и работно време на магазина"
+
+msgid "Note below the estimates"
+msgstr "Уточнение под прогнозата"
+
+msgid "Card language"
+msgstr "Език на карето"
+
+msgid "Follow the site language"
+msgstr "Според езика на сайта"
+
+msgid "Bulgarian"
+msgstr "Български"
+
+msgid "English"
+msgstr "Английски"
+
+msgid "Display and dates"
+msgstr "Показване и период"
+
+msgid "Placement"
+msgstr "Показване"
+
+msgid "Disabled"
+msgstr "Изключено"
+
+msgid "Sitewide banner"
+msgstr "Лента в целия сайт"
+
+msgid "Sitewide floating button"
+msgstr "Плаващ бутон в целия сайт"
+
+msgid "Shortcode only"
+msgstr "Само чрез shortcode"
+
+msgid "Automatic opening"
+msgstr "Автоматично отваряне"
+
+msgid "Once per browser tab"
+msgstr "Веднъж при посещение в рамките на същия таб"
+
+msgid "Show from"
+msgstr "Показване от"
+
+msgid "Show through (inclusive)"
+msgstr "Показване до (включително)"
+
+msgid "Language and copy"
+msgstr "Език и текстове"
+
+msgid "Order dispatch"
+msgstr "Изпращане на поръчки"
+
+msgid "Weekly dispatch schedule"
+msgstr "Седмичен график за изпращане"
+
+msgid "No dispatch on these dates"
+msgstr "Без изпращане на тези дати"
+
+msgid "Extra dispatch days"
+msgstr "Извънредно изпращане на тези дати"
+
+msgid "Customer delivery"
+msgstr "Доставка до клиента"
+
+msgid "Weekly delivery schedule"
+msgstr "Седмичен график за доставки"
+
+msgid "No delivery on these dates"
+msgstr "Без доставки на тези дати"
+
+msgid "Extra delivery days"
+msgstr "Извънредни доставки на тези дати"
+
+msgid "Business days for pickup point delivery"
+msgstr "Работни дни за доставка до офис"
+
+msgid "Business days for home delivery"
+msgstr "Работни дни за доставка на адрес"
+
+msgid "Holiday image"
+msgstr "Празнично изображение"
+
+msgid "Illustration"
+msgstr "Илюстрация"
+
+msgid "Remove"
+msgstr "Премахни"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Documentation"
+msgstr "Документация"
+
+msgid "Report issues"
+msgstr "Докладвай проблем"
+
+msgid "For selected pages, add [holiday_card] to a Shortcode block."
+msgstr "За избрани страници добавете [holiday_card] в блок „Кратък код“."
+
+msgid "Add date"
+msgstr "Добави дата"
+
+msgid "Leave blank for no limit in this direction."
+msgstr "Оставете празно за неограничен период в тази посока."
+
+#, php-format
+msgid "Image for %s"
+msgstr "Изображение за %s"
+
+msgid "Choose an image"
+msgstr "Избери изображение"
+
+msgid "Restore the bundled illustration"
+msgstr "Върни вградената илюстрация"
+
+msgctxt "calendar weekday"
+msgid "Sun"
+msgstr "нд"
+
+msgctxt "calendar weekday"
+msgid "Mon"
+msgstr "пн"
+
+msgctxt "calendar weekday"
+msgid "Tue"
+msgstr "вт"
+
+msgctxt "calendar weekday"
+msgid "Wed"
+msgstr "ср"
+
+msgctxt "calendar weekday"
+msgid "Thu"
+msgstr "чт"
+
+msgctxt "calendar weekday"
+msgid "Fri"
+msgstr "пт"
+
+msgctxt "calendar weekday"
+msgid "Sat"
+msgstr "сб"
+
+msgctxt "calendar month"
+msgid "Jan"
+msgstr "яну"
+
+msgctxt "calendar month"
+msgid "Feb"
+msgstr "фев"
+
+msgctxt "calendar month"
+msgid "Mar"
+msgstr "мар"
+
+msgctxt "calendar month"
+msgid "Apr"
+msgstr "апр"
+
+msgctxt "calendar month"
+msgid "May"
+msgstr "май"
+
+msgctxt "calendar month"
+msgid "Jun"
+msgstr "юни"
+
+msgctxt "calendar month"
+msgid "Jul"
+msgstr "юли"
+
+msgctxt "calendar month"
+msgid "Aug"
+msgstr "авг"
+
+msgctxt "calendar month"
+msgid "Sep"
+msgstr "сеп"
+
+msgctxt "calendar month"
+msgid "Oct"
+msgstr "окт"
+
+msgctxt "calendar month"
+msgid "Nov"
+msgstr "ное"
+
+msgctxt "calendar month"
+msgid "Dec"
+msgstr "дек"
+
+msgctxt "calendar day"
+msgid "today"
+msgstr "днес"
+
+msgid "No scheduled date"
+msgstr "Няма обявена дата"
+
+msgid "If you order today"
+msgstr "Ако поръчате днес"
+
+#, php-format
+msgid "If you order on %s"
+msgstr "Ако поръчате на %s"
+
+msgctxt "calendar day"
+msgid "dispatch day"
+msgstr "изпращаме"
+
+msgctxt "calendar day"
+msgid "no dispatch"
+msgstr "не изпращаме"
+
+msgid "Close"
+msgstr "Затвори"
+
+msgid "Order date"
+msgstr "Дата на поръчката"
+
+msgid "Previous dates"
+msgstr "Предишни дати"
+
+msgid "Next dates"
+msgstr "Следващи дати"
+
+msgid "Choose an order date"
+msgstr "Изберете дата на поръчката"
+
+msgid "Dispatch day"
+msgstr "Изпращаме"
+
+msgid "No dispatch"
+msgstr "Не изпращаме"
+
+msgid "Dispatch date"
+msgstr "Изпращаме на"
+
+msgid "Pickup point delivery"
+msgstr "Получавате до офис"
+
+msgid "Home delivery"
+msgstr "Получавате на адрес"
+
+msgid "Back to shop"
+msgstr "Към магазина"

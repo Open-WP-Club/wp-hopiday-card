@@ -1,6 +1,6 @@
 const assert = require('node:assert/strict');
 const {test} = require('node:test');
-const {schedule, arrival, siteToday, calendarLength} = require('../assets/card.js');
+const {schedule, arrival, siteToday, calendarLength} = require('../../assets/js/card.js');
 
 const date = (key) => new Date(key + 'T00:00:00Z');
 const iso = (value) => value?.toISOString().slice(0, 10);
