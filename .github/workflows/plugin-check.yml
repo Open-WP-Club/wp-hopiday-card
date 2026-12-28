@@ -1,0 +1,14 @@
+name: Plugin Check
+
+# The official WordPress.org Plugin Check (security, performance, general),
+# run by the shared Open WP Club workflow.
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  plugin-check:
+    uses: Open-WP-Club/.github/.github/workflows/plugin-check.yml@main

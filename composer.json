@@ -1,0 +1,11 @@
+{
+  "name": "openwpclub/wp-hopiday-card",
+  "description": "Holiday dispatch and delivery calendar for WordPress",
+  "type": "wordpress-plugin",
+  "require-dev": {
+    "phpunit/phpunit": "^12.5"
+  },
+  "scripts": {
+    "test": "phpunit"
+  }
+}
