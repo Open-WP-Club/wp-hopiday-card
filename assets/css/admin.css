@@ -1,0 +1,41 @@
+.wphc-admin .wphc-settings {
+	display: grid;
+	gap: 16px;
+	max-width: 860px;
+	margin-top: 16px;
+}
+
+.wphc-admin .wphc-settings section {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 14px 20px;
+}
+
+.wphc-admin .wphc-settings h2 {
+	margin: 0;
+	padding-bottom: 12px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.wphc-admin .form-table th,
+.wphc-admin .form-table td {
+	padding-top: 10px;
+	padding-bottom: 10px;
+}
+
+.wphc-admin [hidden] {
+	display: none !important;
+}
+
+.wphc-admin .wphc-image-picker img {
+	display: block;
+	margin-bottom: 8px;
+	border-radius: 4px;
+}
+
+.wphc-admin [data-date-row] {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 6px;
+}

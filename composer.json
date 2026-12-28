@@ -1,9 +1,16 @@
 {
   "name": "openwpclub/wp-hopiday-card",
-  "description": "Holiday dispatch and delivery calendar for WordPress",
+  "description": "Holiday message with an interactive dispatch and delivery calendar for WordPress",
   "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.2"
+  },
   "require-dev": {
-    "phpunit/phpunit": "^12.5"
+    "phpunit/phpunit": "^13.5"
+  },
+  "config": {
+    "sort-packages": true
   },
   "scripts": {
     "test": "phpunit"

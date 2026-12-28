@@ -1,0 +1,347 @@
+# Copyright (C) 2026 Open WP Club
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Holiday Card 1.4.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Open-WP-Club/wp-hopiday-card/issues\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: wp-hopiday-card\n"
+
+msgid "Holiday Card"
+msgstr ""
+
+msgid "A holiday message with an interactive calendar of dispatch and delivery dates."
+msgstr ""
+
+msgid "Open WP Club"
+msgstr ""
+
+msgid "Holiday calendar"
+msgstr ""
+
+msgid "Holiday opening hours"
+msgstr ""
+
+msgid "Happy holidays!"
+msgstr ""
+
+msgid "Dates are estimates and depend on the courier’s schedule."
+msgstr ""
+
+msgid "Enter valid dates for the display period."
+msgstr ""
+
+msgid "The end date must be on or after the start date."
+msgstr ""
+
+msgid "Enter valid exception dates in YYYY-MM-DD format."
+msgstr ""
+
+msgid "Christmas"
+msgstr ""
+
+msgid "Easter"
+msgstr ""
+
+msgid "New Year"
+msgstr ""
+
+msgid "Valentine’s Day"
+msgstr ""
+
+msgid "Labour Day"
+msgstr ""
+
+msgid "Halloween"
+msgstr ""
+
+msgid "Europe Day"
+msgstr ""
+
+msgid "No illustration"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Mon"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Tue"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Wed"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Thu"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Fri"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Sat"
+msgstr ""
+
+msgctxt "weekday checkbox"
+msgid "Sun"
+msgstr ""
+
+msgid "Button text"
+msgstr ""
+
+msgid "Card title"
+msgstr ""
+
+msgid "Message and store hours"
+msgstr ""
+
+msgid "Note below the estimates"
+msgstr ""
+
+msgid "Card language"
+msgstr ""
+
+msgid "Follow the site language"
+msgstr ""
+
+msgid "Bulgarian"
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "Display and dates"
+msgstr ""
+
+msgid "Placement"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Sitewide banner"
+msgstr ""
+
+msgid "Sitewide floating button"
+msgstr ""
+
+msgid "Shortcode only"
+msgstr ""
+
+msgid "Automatic opening"
+msgstr ""
+
+msgid "Once per browser tab"
+msgstr ""
+
+msgid "Show from"
+msgstr ""
+
+msgid "Show through (inclusive)"
+msgstr ""
+
+msgid "Language and copy"
+msgstr ""
+
+msgid "Order dispatch"
+msgstr ""
+
+msgid "Weekly dispatch schedule"
+msgstr ""
+
+msgid "No dispatch on these dates"
+msgstr ""
+
+msgid "Extra dispatch days"
+msgstr ""
+
+msgid "Customer delivery"
+msgstr ""
+
+msgid "Weekly delivery schedule"
+msgstr ""
+
+msgid "No delivery on these dates"
+msgstr ""
+
+msgid "Extra delivery days"
+msgstr ""
+
+msgid "Business days for pickup point delivery"
+msgstr ""
+
+msgid "Business days for home delivery"
+msgstr ""
+
+msgid "Holiday image"
+msgstr ""
+
+msgid "Illustration"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Documentation"
+msgstr ""
+
+msgid "Report issues"
+msgstr ""
+
+msgid "For selected pages, add [holiday_card] to a Shortcode block."
+msgstr ""
+
+msgid "Add date"
+msgstr ""
+
+msgid "Leave blank for no limit in this direction."
+msgstr ""
+
+#, php-format
+msgid "Image for %s"
+msgstr ""
+
+msgid "Choose an image"
+msgstr ""
+
+msgid "Restore the bundled illustration"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Sun"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Mon"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Tue"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Wed"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Thu"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Fri"
+msgstr ""
+
+msgctxt "calendar weekday"
+msgid "Sat"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Jan"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Feb"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Mar"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Apr"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "May"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Jun"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Jul"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Aug"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Sep"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Oct"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Nov"
+msgstr ""
+
+msgctxt "calendar month"
+msgid "Dec"
+msgstr ""
+
+msgctxt "calendar day"
+msgid "today"
+msgstr ""
+
+msgid "No scheduled date"
+msgstr ""
+
+msgid "If you order today"
+msgstr ""
+
+#, php-format
+msgid "If you order on %s"
+msgstr ""
+
+msgctxt "calendar day"
+msgid "dispatch day"
+msgstr ""
+
+msgctxt "calendar day"
+msgid "no dispatch"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Order date"
+msgstr ""
+
+msgid "Previous dates"
+msgstr ""
+
+msgid "Next dates"
+msgstr ""
+
+msgid "Choose an order date"
+msgstr ""
+
+msgid "Dispatch day"
+msgstr ""
+
+msgid "No dispatch"
+msgstr ""
+
+msgid "Dispatch date"
+msgstr ""
+
+msgid "Pickup point delivery"
+msgstr ""
+
+msgid "Home delivery"
+msgstr ""
+
+msgid "Back to shop"
+msgstr ""
