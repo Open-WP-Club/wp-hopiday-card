@@ -7,6 +7,9 @@ return array (
   'x-domain' => 'wp-hopiday-card',
   'messages' => 
   array (
+    'Uninstall' => 'Деинсталиране',
+    'Keep data when the plugin is deleted' => 'Запазване на данните при изтриване на плъгина',
+    'Keep the settings and the calendar when the plugin is deleted from the Plugins screen' => 'Настройките и календарът остават, когато плъгинът бъде изтрит от екрана „Разширения“',
     'Holiday Card' => 'Празничен календар за доставки',
     'A holiday message with an interactive calendar of dispatch and delivery dates.' => 'Празнично съобщение с интерактивен календар за изпращане и доставка.',
     'Open WP Club' => 'Open WP Club',

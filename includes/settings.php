@@ -65,6 +65,7 @@ function defaults(): array {
 		'office'          => 1,
 		'address'         => 1,
 		'auto'            => 0,
+		'keep_data'       => 0,
 	] + in_language( 'bg', __NAMESPACE__ . '\default_copy' );
 }
 
@@ -183,6 +184,7 @@ function sanitize( $input ): array {
 		$result[ $key ] = max( 0, min( 30, (int) ( $input[ $key ] ?? 1 ) ) );
 	}
 	$result['auto']      = empty( $input['auto'] ) ? 0 : 1;
+	$result['keep_data'] = empty( $input['keep_data'] ) ? 0 : 1;
 	$result['placement'] = in_array( $input['placement'] ?? '', [ 'site', 'floating', 'shortcode' ], true ) ? $input['placement'] : 'off';
 	return $result;
 }

@@ -127,6 +127,12 @@ function admin_sections(): array {
 				'illustration' => [ __( 'Illustration', 'wp-hopiday-card' ), 'select', illustrations() ],
 			],
 		],
+		'uninstall' => [
+			'heading' => __( 'Uninstall', 'wp-hopiday-card' ),
+			'fields'  => [
+				'keep_data' => [ __( 'Keep data when the plugin is deleted', 'wp-hopiday-card' ), 'checkbox', __( 'Keep the settings and the calendar when the plugin is deleted from the Plugins screen', 'wp-hopiday-card' ) ],
+			],
+		],
 	];
 }
 
