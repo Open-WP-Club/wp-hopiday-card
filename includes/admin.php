@@ -81,7 +81,7 @@ function admin_sections(): array {
 	}
 
 	return [
-		'display'  => [
+		'display'   => [
 			'heading' => __( 'Display and dates', 'wp-hopiday-card' ),
 			'fields'  => [
 				'placement' => [
@@ -99,11 +99,11 @@ function admin_sections(): array {
 				'end'       => [ __( 'Show through (inclusive)', 'wp-hopiday-card' ), 'date' ],
 			],
 		],
-		'copy'     => [
+		'copy'      => [
 			'heading' => __( 'Language and copy', 'wp-hopiday-card' ),
 			'fields'  => $language,
 		],
-		'dispatch' => [
+		'dispatch'  => [
 			'heading' => __( 'Order dispatch', 'wp-hopiday-card' ),
 			'fields'  => [
 				'dispatch' => [ __( 'Weekly dispatch schedule', 'wp-hopiday-card' ), 'week', $weekdays ],
@@ -111,7 +111,7 @@ function admin_sections(): array {
 				'open'     => [ __( 'Extra dispatch days', 'wp-hopiday-card' ), 'dates' ],
 			],
 		],
-		'delivery' => [
+		'delivery'  => [
 			'heading' => __( 'Customer delivery', 'wp-hopiday-card' ),
 			'fields'  => [
 				'delivery'        => [ __( 'Weekly delivery schedule', 'wp-hopiday-card' ), 'week', $weekdays ],
@@ -121,7 +121,7 @@ function admin_sections(): array {
 				'address'         => [ __( 'Business days for home delivery', 'wp-hopiday-card' ), 'number', [ 0, 30 ] ],
 			],
 		],
-		'art'      => [
+		'art'       => [
 			'heading' => __( 'Holiday image', 'wp-hopiday-card' ),
 			'fields'  => [
 				'illustration' => [ __( 'Illustration', 'wp-hopiday-card' ), 'select', illustrations() ],

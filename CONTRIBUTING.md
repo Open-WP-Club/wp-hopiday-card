@@ -68,6 +68,15 @@ node --test tests/js/*.test.cjs
 
 A test fails when a translatable string has no Bulgarian translation.
 
+### Quality checks
+
+`composer install` also installs git hooks from
+[openwpclub/dev-tools](https://github.com/Open-WP-Club/dev-tools): the
+pre-commit hook checks the staged files (coding standard and security sniffs,
+secrets, `ABSPATH` guards), the pre-push hook runs every check, PHPStan and the
+tests included. Run them yourself with `composer check`, and let PHPCS fix the
+formatting with `vendor/bin/owc-check --fix`. CI runs the same checks.
+
 ## Translations
 
 After changing strings, update the template and the Bulgarian translation
