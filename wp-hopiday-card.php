@@ -3,7 +3,7 @@
  * Plugin Name: Holiday Card
  * Plugin URI: https://github.com/Open-WP-Club/wp-hopiday-card
  * Description: A holiday message with an interactive calendar of dispatch and delivery dates.
- * Version: 1.4.0
+ * Version: 1.5.0
  * Author: Open WP Club
  * Author URI: https://openwpclub.com/
  * License: GPL v2 or later
@@ -21,7 +21,7 @@ namespace WPHolidayCard;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPHC_VERSION', '1.4.0' );
+define( 'WPHC_VERSION', '1.5.0' );
 define( 'WPHC_FILE', __FILE__ );
 define( 'WPHC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WPHC_URL', plugin_dir_url( __FILE__ ) );
