@@ -76,7 +76,7 @@ function in_language( string $language, callable $callback ) {
  */
 function bulgarian( string $text, string $context = '' ): string {
 	static $loaded = false;
-	$controller = \WP_Translation_Controller::get_instance();
+	$controller    = \WP_Translation_Controller::get_instance();
 	if ( ! $loaded ) {
 		$controller->load_file( WPHC_DIR . 'languages/wp-hopiday-card-bg_BG.l10n.php', 'wp-hopiday-card-card', 'bg_BG' );
 		$loaded = true;
